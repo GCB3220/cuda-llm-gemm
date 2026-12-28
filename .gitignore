@@ -1,0 +1,23 @@
+# Build outputs
+build/
+build-clean/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.so
+*.a
+*.out
+
+# Generated profiling artifacts
+*.ncu-rep
+*.nsys-rep
+
+# Local experiment results
+results/
+
+# Personal notes and editor files
+resume_bullets.md
+.DS_Store
+.vscode/
+.idea/
+*.swp
